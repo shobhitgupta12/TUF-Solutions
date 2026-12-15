@@ -6,13 +6,13 @@
 
 | Total Solved | 🟢 Easy | 🟡 Medium | 🔴 Hard | Last Synced |
 | :---: | :---: | :---: | :---: | :---: |
-| **46** | 36 | 10 | 0 | `2026-12-14` |
+| **47** | 36 | 11 | 0 | `2026-12-15` |
 
 ---
 
 ## 🗂️ Solved Problems Index
 
-### DSA (46)
+### DSA (47)
 
 | # | Title | Solution(s) | Difficulty | Topic | Last Synced |
 | :---: | :--- | :---: | :---: | :--- | :---: |
@@ -38,30 +38,31 @@
 | 0020 | [Left Rotate Array by One](./DSA/Beginner-Problems/left-rotate-array-by-one) | [PY](./DSA/Beginner-Problems/left-rotate-array-by-one/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-10-27` |
 | 0021 | [Lower Bound](./DSA/Binary-Search/lower-bound) | [PY](./DSA/Binary-Search/lower-bound/solution.py) | 🟢 Easy | `Binary-Search` | `2026-09-15` |
 | 0022 | [Maximum Consecutive Ones](./DSA/Beginner-Problems/maximum-consecutive-ones) | [PY](./DSA/Beginner-Problems/maximum-consecutive-ones/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-10-27` |
-| 0023 | [Pattern 11](./DSA/Beginner-Problems/pattern-11) | [PY](./DSA/Beginner-Problems/pattern-11/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
-| 0024 | [Pattern 12](./DSA/Beginner-Problems/pattern-12) | [PY](./DSA/Beginner-Problems/pattern-12/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
-| 0025 | [Pattern 13](./DSA/Beginner-Problems/pattern-13) | [PY](./DSA/Beginner-Problems/pattern-13/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
-| 0026 | [Pattern 14](./DSA/Beginner-Problems/pattern-14) | [PY](./DSA/Beginner-Problems/pattern-14/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
-| 0027 | [Pattern 15](./DSA/Beginner-Problems/pattern-15) | [PY](./DSA/Beginner-Problems/pattern-15/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
-| 0028 | [Pattern 16](./DSA/Beginner-Problems/pattern-16) | [PY](./DSA/Beginner-Problems/pattern-16/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
-| 0029 | [Pattern 17](./DSA/Beginner-Problems/pattern-17) | [PY](./DSA/Beginner-Problems/pattern-17/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
-| 0030 | [Pattern 19](./DSA/Beginner-Problems/pattern-19) | [PY](./DSA/Beginner-Problems/pattern-19/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-12` |
-| 0031 | [Pattern 20](./DSA/Beginner-Problems/pattern-20) | [PY](./DSA/Beginner-Problems/pattern-20/solution.py) | 🟡 Medium | `Beginner-Problems` | `2026-09-12` |
-| 0032 | [Pattern 21](./DSA/Beginner-Problems/pattern-21) | [PY](./DSA/Beginner-Problems/pattern-21/solution.py) | 🟡 Medium | `Beginner-Problems` | `2026-09-12` |
-| 0033 | [Print 1 to N using Recursion](./DSA/Recursion/print-1-to-n-using-recursion) | [PY](./DSA/Recursion/print-1-to-n-using-recursion/solution.py) | 🟢 Easy | `Recursion` | `2026-09-12` |
-| 0034 | [Print N To 1 Using Recursion](./DSA/Recursion/print-n-to-1-using-recursion) | [PY](./DSA/Recursion/print-n-to-1-using-recursion/solution.py) | 🟡 Medium | `Recursion` | `2026-09-12` |
-| 0035 | [Remove duplicates from sorted array](./DSA/Arrays/remove-duplicates-from-sorted-array) | [PY](./DSA/Arrays/remove-duplicates-from-sorted-array/solution.py) | 🟢 Easy | `Arrays` | `2026-09-13` |
-| 0036 | [Reverse an array](./DSA/Beginner-Problems/reverse-an-array) | [PY](./DSA/Beginner-Problems/reverse-an-array/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-10-26` |
-| 0037 | [Reverse an array 2](./DSA/Beginner-Problems/reverse-an-array-ii) | [PY](./DSA/Beginner-Problems/reverse-an-array-ii/solution.py) | 🟡 Medium | `Beginner-Problems` | `2026-10-27` |
-| 0038 | [Search in rotated sorted array-I](./DSA/Binary-Search/search-in-rotated-sorted-array-i) | [PY](./DSA/Binary-Search/search-in-rotated-sorted-array-i/solution.py) | 🟡 Medium | `Binary-Search` | `2026-09-15` |
-| 0039 | [Search insert position](./DSA/Binary-Search/search-insert-position) | [PY](./DSA/Binary-Search/search-insert-position/solution.py) | 🟢 Easy | `Binary-Search` | `2026-09-15` |
-| 0040 | [Search X in sorted array](./DSA/Binary-Search/search-x-in-sorted-array) | [PY](./DSA/Binary-Search/search-x-in-sorted-array/solution.py) | 🟢 Easy | `Binary-Search` | `2026-09-15` |
-| 0041 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [PY](./DSA/Arrays/second-largest-element/solution.py) | 🟢 Easy | `Arrays` | `2026-09-13` |
-| 0042 | [Selection Sort](./DSA/Sorting/selection-sort) | [PY](./DSA/Sorting/selection-sort/solution.py) | 🟢 Easy | `Sorting` | `2026-09-13` |
-| 0043 | [Sum of Digits in a Given Number](./DSA/Beginner-Problems/sum-of-digits-in-a-given-number) | [PY](./DSA/Beginner-Problems/sum-of-digits-in-a-given-number/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-10-27` |
-| 0044 | [Sum of First N Numbers](./DSA/Beginner-Problems/sum-of-first-n-numbers) | [PY](./DSA/Beginner-Problems/sum-of-first-n-numbers/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-12` |
-| 0045 | [Swap Two Numbers](./DSA/General/swap-two-numbers) | [PY](./DSA/General/swap-two-numbers/solution.py) | 🟢 Easy | `General` | `2026-09-12` |
-| 0046 | [Upper Bound](./DSA/Binary-Search/upper-bound) | [PY](./DSA/Binary-Search/upper-bound/solution.py) | 🟡 Medium | `Binary-Search` | `2026-09-15` |
+| 0023 | [Palindrome Check](./DSA/Beginner-Problems/palindrome-check) | [PY](./DSA/Beginner-Problems/palindrome-check/solution.py) | 🟡 Medium | `Beginner-Problems` | `2026-12-15` |
+| 0024 | [Pattern 11](./DSA/Beginner-Problems/pattern-11) | [PY](./DSA/Beginner-Problems/pattern-11/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
+| 0025 | [Pattern 12](./DSA/Beginner-Problems/pattern-12) | [PY](./DSA/Beginner-Problems/pattern-12/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
+| 0026 | [Pattern 13](./DSA/Beginner-Problems/pattern-13) | [PY](./DSA/Beginner-Problems/pattern-13/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
+| 0027 | [Pattern 14](./DSA/Beginner-Problems/pattern-14) | [PY](./DSA/Beginner-Problems/pattern-14/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
+| 0028 | [Pattern 15](./DSA/Beginner-Problems/pattern-15) | [PY](./DSA/Beginner-Problems/pattern-15/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
+| 0029 | [Pattern 16](./DSA/Beginner-Problems/pattern-16) | [PY](./DSA/Beginner-Problems/pattern-16/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
+| 0030 | [Pattern 17](./DSA/Beginner-Problems/pattern-17) | [PY](./DSA/Beginner-Problems/pattern-17/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-11` |
+| 0031 | [Pattern 19](./DSA/Beginner-Problems/pattern-19) | [PY](./DSA/Beginner-Problems/pattern-19/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-12` |
+| 0032 | [Pattern 20](./DSA/Beginner-Problems/pattern-20) | [PY](./DSA/Beginner-Problems/pattern-20/solution.py) | 🟡 Medium | `Beginner-Problems` | `2026-09-12` |
+| 0033 | [Pattern 21](./DSA/Beginner-Problems/pattern-21) | [PY](./DSA/Beginner-Problems/pattern-21/solution.py) | 🟡 Medium | `Beginner-Problems` | `2026-09-12` |
+| 0034 | [Print 1 to N using Recursion](./DSA/Recursion/print-1-to-n-using-recursion) | [PY](./DSA/Recursion/print-1-to-n-using-recursion/solution.py) | 🟢 Easy | `Recursion` | `2026-09-12` |
+| 0035 | [Print N To 1 Using Recursion](./DSA/Recursion/print-n-to-1-using-recursion) | [PY](./DSA/Recursion/print-n-to-1-using-recursion/solution.py) | 🟡 Medium | `Recursion` | `2026-09-12` |
+| 0036 | [Remove duplicates from sorted array](./DSA/Arrays/remove-duplicates-from-sorted-array) | [PY](./DSA/Arrays/remove-duplicates-from-sorted-array/solution.py) | 🟢 Easy | `Arrays` | `2026-09-13` |
+| 0037 | [Reverse an array](./DSA/Beginner-Problems/reverse-an-array) | [PY](./DSA/Beginner-Problems/reverse-an-array/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-10-26` |
+| 0038 | [Reverse an array 2](./DSA/Beginner-Problems/reverse-an-array-ii) | [PY](./DSA/Beginner-Problems/reverse-an-array-ii/solution.py) | 🟡 Medium | `Beginner-Problems` | `2026-10-27` |
+| 0039 | [Search in rotated sorted array-I](./DSA/Binary-Search/search-in-rotated-sorted-array-i) | [PY](./DSA/Binary-Search/search-in-rotated-sorted-array-i/solution.py) | 🟡 Medium | `Binary-Search` | `2026-09-15` |
+| 0040 | [Search insert position](./DSA/Binary-Search/search-insert-position) | [PY](./DSA/Binary-Search/search-insert-position/solution.py) | 🟢 Easy | `Binary-Search` | `2026-09-15` |
+| 0041 | [Search X in sorted array](./DSA/Binary-Search/search-x-in-sorted-array) | [PY](./DSA/Binary-Search/search-x-in-sorted-array/solution.py) | 🟢 Easy | `Binary-Search` | `2026-09-15` |
+| 0042 | [Second Largest Element](./DSA/Arrays/second-largest-element) | [PY](./DSA/Arrays/second-largest-element/solution.py) | 🟢 Easy | `Arrays` | `2026-09-13` |
+| 0043 | [Selection Sort](./DSA/Sorting/selection-sort) | [PY](./DSA/Sorting/selection-sort/solution.py) | 🟢 Easy | `Sorting` | `2026-09-13` |
+| 0044 | [Sum of Digits in a Given Number](./DSA/Beginner-Problems/sum-of-digits-in-a-given-number) | [PY](./DSA/Beginner-Problems/sum-of-digits-in-a-given-number/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-10-27` |
+| 0045 | [Sum of First N Numbers](./DSA/Beginner-Problems/sum-of-first-n-numbers) | [PY](./DSA/Beginner-Problems/sum-of-first-n-numbers/solution.py) | 🟢 Easy | `Beginner-Problems` | `2026-09-12` |
+| 0046 | [Swap Two Numbers](./DSA/General/swap-two-numbers) | [PY](./DSA/General/swap-two-numbers/solution.py) | 🟢 Easy | `General` | `2026-09-12` |
+| 0047 | [Upper Bound](./DSA/Binary-Search/upper-bound) | [PY](./DSA/Binary-Search/upper-bound/solution.py) | 🟡 Medium | `Binary-Search` | `2026-09-15` |
 
 ---
 
